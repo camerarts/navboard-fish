@@ -330,7 +330,7 @@ const CommandPalette: React.FC<CommandPaletteProps> = ({
             style={{ color: 'var(--text-primary)' }}
           />
           <kbd
-            className="hidden rounded-md border px-1.5 py-0.5 text-[10px] font-semibold sm:block"
+            className="hidden rounded-md border px-1.5 py-0.5 text-[11px] font-semibold sm:block"
             style={{ borderColor: 'var(--border-color)', color: 'var(--text-secondary)' }}
           >
             ESC
@@ -378,7 +378,7 @@ const CommandPalette: React.FC<CommandPaletteProps> = ({
                   </span>
                   {item.subtitle && (
                     <span
-                      className="block truncate text-[10.5px]"
+                      className="block truncate text-[11px]"
                       style={{ color: 'var(--text-secondary)' }}
                     >
                       {item.subtitle}
@@ -386,7 +386,7 @@ const CommandPalette: React.FC<CommandPaletteProps> = ({
                   )}
                 </span>
                 <span
-                  className="shrink-0 text-[9px] font-bold uppercase tracking-wider"
+                  className="shrink-0 text-[11px] font-bold uppercase tracking-wider"
                   style={{ color: 'var(--text-secondary)', opacity: 0.55 }}
                 >
                   {KIND_LABEL[item.kind]}
@@ -397,7 +397,7 @@ const CommandPalette: React.FC<CommandPaletteProps> = ({
         </div>
 
         <div
-          className="flex shrink-0 items-center gap-3 border-t px-3.5 py-2 text-[10px]"
+          className="flex shrink-0 items-center gap-3 border-t px-3.5 py-2 text-[11px]"
           style={{ borderColor: 'var(--border-color)', color: 'var(--text-secondary)' }}
         >
           <span className="flex items-center gap-1">

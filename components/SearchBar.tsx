@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowRight, Command, CornerDownLeft, Globe, Hash, Search } from 'lucide-react';
+import { ArrowRight, Command, CornerDownLeft, Globe, Hash, Search, X } from 'lucide-react';
 import { Bookmark, Category, SearchEngine } from '../types';
 import { searchBookmarks } from '../lib/search';
 import { fuzzyScore } from '../lib/fuzzy';
@@ -220,6 +220,22 @@ const SearchBar: React.FC<SearchBarProps> = ({
           <Command size={12} />
           <span className="tabular-nums">K</span>
         </button>
+
+        {query.trim() && (
+          <button
+            type="button"
+            onClick={() => {
+              setQuery('');
+              setCursor(0);
+              inputRef.current?.focus();
+            }}
+            aria-label="清除搜索内容"
+            className="shrink-0 rounded-full p-1.5 transition-colors hover:bg-[var(--bg-subtle)] active:scale-90"
+            style={{ color: 'var(--text-secondary)' }}
+          >
+            <X size={14} />
+          </button>
+        )}
 
         <button
           type="submit"

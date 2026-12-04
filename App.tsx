@@ -441,8 +441,8 @@ const AppShell: React.FC = () => {
     setCategories((prev) => prev.filter((item) => item.id !== id));
     setBookmarks((prev) => prev.filter((item) => item.categoryId !== id));
     toast({
-      message: `已删除分类「${target?.name || ''}」${affected ? `及其中 ${affected} 个书签` : ''}`,
-      kind: 'info',
+      message: `已删除分类「${target?.name || ''}」${affected ? `，其中 ${affected} 个书签一并删除` : ''}`,
+      kind: 'error',
       actionLabel: '撤销',
       onAction: () => {
         setCategories(snapshot.categories);
